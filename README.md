@@ -36,3 +36,7 @@ Modelagem relacional, `JOIN`, agregações, CTEs, funções de janela e indicado
 - Uma evolução natural seria adicionar custos, margem, canais e status logísticos.
 
 Todos os registros são fictícios e destinados exclusivamente à demonstração.
+
+## Qualidade e documentação
+
+Antes dos KPIs, execute `validacoes.sql`. O arquivo `DICIONARIO_DADOS.md` documenta as entidades, chaves e relações do modelo.
